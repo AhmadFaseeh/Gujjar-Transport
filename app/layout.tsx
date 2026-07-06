@@ -4,6 +4,7 @@ import "./globals.css";
 
 import { Footer } from "@/components/layout/footer";
 import { Navbar } from "@/components/layout/navbar";
+import { FloatingActions } from "@/components/common/floating-actions";
 import { company } from "@/lib/constants";
 
 const geistSans = Geist({
@@ -69,6 +70,7 @@ export default function RootLayout({
         <Navbar />
         <main className="flex-1">{children}</main>
         <Footer />
+        <FloatingActions />
       </body>
     </html>
   );

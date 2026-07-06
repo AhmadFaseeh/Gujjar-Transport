@@ -1,5 +1,8 @@
 import Link from "next/link";
 
+import { FaqAccordion } from "@/components/common/faq-accordion";
+import { GalleryPreview } from "@/components/common/gallery-preview";
+import { Testimonials } from "@/components/common/testimonials";
 import { Button } from "@/components/ui/button";
 import { Container } from "@/components/ui/container";
 import { MetricCard } from "@/components/common/metric-card";
@@ -297,6 +300,10 @@ export function HomepageSections() {
           </div>
         </Container>
       </section>
+
+      <GalleryPreview />
+      <Testimonials />
+      <FaqAccordion />
     </div>
   );
 }
