@@ -85,8 +85,6 @@ export default function ServicesPage() {
           View Fleet Lineup
         </Link>
       </PageHero>
-
-      {/* SERVICES 3-COLUMN MODERN EDITORIAL GRID */}
       <section className="bg-white py-20 border-b border-slate-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-2xl mx-auto mb-14">
@@ -106,30 +104,19 @@ export default function ServicesPage() {
                 className="rounded-3xl border border-slate-200 bg-white overflow-hidden flex flex-col justify-between shadow-sm hover:shadow-xl hover:border-[#84CC16]/60 transition-all duration-300 group hover:-translate-y-1"
               >
                 <div>
-                  {/* Top Image Banner with Floating Icon and Badge */}
                   <div className="h-52 relative overflow-hidden bg-slate-100">
                     <div
                       className="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105"
                       style={{ backgroundImage: `url('${service.image}')` }}
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-[#070D1E]/70 via-transparent to-black/20" />
-                    
-                    {/* Top Floating Badge */}
                     <div className="absolute top-4 right-4">
                       <span className="inline-block px-3 py-1 rounded-full bg-[#0F172A]/85 backdrop-blur-md text-[#84CC16] text-[11px] font-bold border border-white/15 shadow-md">
                         {service.tag}
                       </span>
                     </div>
-
-                    {/* Bottom Left Floating Icon */}
-                    <div className="absolute -bottom-0 left-6 translate-y-1/2">
-                      <div className="flex h-13 w-13 items-center justify-center rounded-2xl bg-white border border-slate-200/90 text-[#4D7C0F] shadow-lg group-hover:scale-105 group-hover:border-[#84CC16] transition-all">
-                        <service.icon className="h-6 w-6" strokeWidth={2} />
-                      </div>
-                    </div>
                   </div>
 
-                  {/* Card Content */}
                   <div className="p-6 pt-9">
                     <h3 className="text-lg font-bold text-[#0F172A] mb-2 group-hover:text-[#4D7C0F] transition-colors leading-snug">
                       {service.title}
@@ -137,7 +124,7 @@ export default function ServicesPage() {
                     <p className="text-slate-600 text-xs leading-relaxed mb-5 font-normal">
                       {service.description}
                     </p>
-                    
+
                     {/* Feature Bullets */}
                     <div className="space-y-2 pt-2 border-t border-slate-100">
                       {service.benefits.map((b) => (

@@ -103,7 +103,7 @@ export function PremiumHero() {
             <div className="relative">
 
               {/* Clean Top Stats Pill */}
-              <div className="absolute -top-6 right-2 sm:right-6 z-20 flex items-center gap-3 px-4 py-2 rounded-2xl bg-white text-[#0F172A] border border-slate-200 animate-float-slow">
+              <div className="hidden sm:flex absolute -top-6 right-6 z-20 items-center gap-3 px-4 py-2 rounded-2xl bg-white text-[#0F172A] border border-slate-200 shadow-md animate-float-slow">
                 <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-lime-50 text-[#4D7C0F] font-bold">
                   <CheckCircle2 className="h-5 w-5" />
                 </div>

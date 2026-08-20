@@ -183,11 +183,11 @@ function TrackingContent() {
       <section className="py-16 bg-[#F8FAFC]">
         <div className="max-w-4xl mx-auto px-4 sm:px-6">
           <div className="rounded-[2.25rem] border border-slate-200 bg-white p-8 sm:p-10 shadow-xl">
-            <span className="text-xs font-black uppercase tracking-widest text-[#0284C7] block mb-2">
-              TRACK YOUR CARGO
+            <span className="badge-lime text-[10px] mb-3">
+              Live Telematics Search
             </span>
-            <h2 className="text-xl sm:text-2xl font-black text-[#0F172A] uppercase mb-6">
-              ENTER YOUR SHIPMENT REFERENCE / WAYBILL
+            <h2 className="text-xl sm:text-2xl font-extrabold text-[#0F172A] tracking-tight mb-6">
+              Enter Your Shipment Reference or Waybill
             </h2>
 
             <div className="flex flex-col sm:flex-row gap-3">
@@ -198,7 +198,7 @@ function TrackingContent() {
                   value={input}
                   onChange={(e) => setInput(e.target.value)}
                   onKeyDown={(e) => e.key === "Enter" && handleTrack()}
-                  className="w-full bg-[#F1F5F9] border border-slate-300 rounded-2xl pl-12 pr-4 py-4 text-base text-[#0F172A] placeholder:text-slate-400 font-mono focus:outline-none focus:border-[#84CC16] focus:bg-white focus:ring-2 focus:ring-[#84CC16]/20 transition-all uppercase"
+                  className="w-full bg-[#F1F5F9] border border-slate-300 rounded-2xl pl-12 pr-4 py-4 text-sm sm:text-base text-[#0F172A] placeholder:text-slate-400 font-mono focus:outline-none focus:border-[#84CC16] focus:bg-white focus:ring-2 focus:ring-[#84CC16]/20 transition-all uppercase"
                   placeholder="e.g. GT-8921-OM"
                 />
               </div>
@@ -206,14 +206,14 @@ function TrackingContent() {
                 type="button"
                 onClick={handleTrack}
                 disabled={!input.trim() || loading}
-                className="btn-lime px-8 py-4 text-xs font-black uppercase tracking-wider shrink-0 disabled:opacity-40 disabled:cursor-not-allowed"
+                className="btn-lime px-8 py-4 text-xs font-bold shrink-0 disabled:opacity-40 disabled:cursor-not-allowed shadow-md justify-center"
               >
                 {loading ? (
                   <div className="h-5 w-5 rounded-full border-2 border-[#070D1E] border-t-transparent animate-spin" />
                 ) : (
                   <>
                     <Search className="h-4 w-4 stroke-[2.5]" />
-                    <span>TRACK NOW</span>
+                    <span>Track Shipment</span>
                   </>
                 )}
               </button>
