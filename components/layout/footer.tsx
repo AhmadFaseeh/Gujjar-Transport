@@ -83,7 +83,7 @@ export function Footer() {
       </div>
 
       {/* MAIN WHITE FOOTER GRID */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-16">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-16">
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-12 gap-10 lg:gap-8">
           
           {/* Col 1: Brand & Logo (Mobile: Full width) */}
