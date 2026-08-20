@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Phone, MessageSquare, ShieldCheck, Mail, MapPin } from "lucide-react";
+import { Phone, MessageSquare, ShieldCheck, Mail, MapPin, ArrowRight } from "lucide-react";
 
 import { BrandLogo } from "@/components/common/brand-logo";
 import { company, contactInfo } from "@/lib/constants";
@@ -59,11 +59,11 @@ export function Footer() {
             </p>
           </div>
 
-          <div className="flex flex-wrap items-center gap-3 shrink-0">
+          <div className="flex flex-wrap items-center gap-3 shrink-0 w-full sm:w-auto">
             <a
               href={`tel:${contactInfo.phone}`}
               aria-label={`Call Gujjar Transport at ${contactInfo.phone}`}
-              className="btn-lime text-xs px-6 py-3.5 shadow-md flex items-center gap-2"
+              className="btn-lime text-xs px-6 py-3.5 shadow-md flex items-center justify-center gap-2 flex-1 sm:flex-initial"
             >
               <Phone className="h-3.5 w-3.5" />
               <span>{contactInfo.phone}</span>
@@ -73,7 +73,7 @@ export function Footer() {
               target="_blank"
               rel="noreferrer"
               aria-label="Chat with Gujjar Transport operations desk on WhatsApp"
-              className="px-6 py-3.5 rounded-full bg-[#25D366] text-white font-bold text-xs hover:bg-[#20bd5a] transition-all flex items-center gap-2 shadow-md"
+              className="px-6 py-3.5 rounded-full bg-[#25D366] text-white font-bold text-xs hover:bg-[#20bd5a] transition-all flex items-center justify-center gap-2 shadow-md flex-1 sm:flex-initial"
             >
               <MessageSquare className="h-3.5 w-3.5" />
               <span>WhatsApp Dispatch</span>
@@ -83,11 +83,11 @@ export function Footer() {
       </div>
 
       {/* MAIN WHITE FOOTER GRID */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
-        <div className="grid grid-cols-2 md:grid-cols-12 gap-10 lg:gap-8">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-16">
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-12 gap-10 lg:gap-8">
           
-          {/* Col 1: Brand & Logo */}
-          <div className="col-span-2 md:col-span-4 space-y-5">
+          {/* Col 1: Brand & Logo (Mobile: Full width) */}
+          <div className="sm:col-span-2 md:col-span-4 space-y-4">
             <Link href="/" className="inline-block group" aria-label="Gujjar Transport Home">
               <BrandLogo size="lg" theme="light" />
             </Link>
@@ -97,7 +97,7 @@ export function Footer() {
             </p>
 
             {/* Official Social Media SVG Vector Icons */}
-            <div className="flex items-center gap-2.5 pt-2" aria-label="Social media links">
+            <div className="flex items-center gap-2.5 pt-1" aria-label="Social media links">
               {socialLinks.map((s) => (
                 <a
                   key={s.name}
@@ -114,113 +114,113 @@ export function Footer() {
           </div>
 
           {/* Col 2: Our Services */}
-          <div className="col-span-1 md:col-span-2 space-y-4">
-            <h4 className="text-xs font-bold uppercase tracking-wider text-[#0F172A]">
+          <div className="sm:col-span-1 md:col-span-2 space-y-3">
+            <h4 className="text-xs font-bold uppercase tracking-wider text-[#0F172A] border-b border-slate-100 pb-2">
               Our Services
             </h4>
-            <ul className="space-y-2.5 text-xs text-slate-600 font-medium">
+            <ul className="space-y-2 text-xs text-slate-600 font-medium">
               <li>
-                <Link href="/services" className="hover:text-[#4D7C0F] transition-colors">Full Truckload (FTL)</Link>
+                <Link href="/services" className="hover:text-[#4D7C0F] transition-colors block py-0.5">Full Truckload (FTL)</Link>
               </li>
               <li>
-                <Link href="/services" className="hover:text-[#4D7C0F] transition-colors">Shared Cargo (LTL)</Link>
+                <Link href="/services" className="hover:text-[#4D7C0F] transition-colors block py-0.5">Shared Cargo (LTL)</Link>
               </li>
               <li>
-                <Link href="/services" className="hover:text-[#4D7C0F] transition-colors">Cross-Border GCC Freight</Link>
+                <Link href="/services" className="hover:text-[#4D7C0F] transition-colors block py-0.5">Cross-Border GCC Freight</Link>
               </li>
               <li>
-                <Link href="/services" className="hover:text-[#4D7C0F] transition-colors">Cold Chain Reefer Trucks</Link>
+                <Link href="/services" className="hover:text-[#4D7C0F] transition-colors block py-0.5">Cold Chain Reefer Trucks</Link>
               </li>
               <li>
-                <Link href="/services" className="hover:text-[#4D7C0F] transition-colors">Heavy Equipment Low-Bed</Link>
+                <Link href="/services" className="hover:text-[#4D7C0F] transition-colors block py-0.5">Heavy Equipment Low-Bed</Link>
               </li>
               <li>
-                <Link href="/services" className="hover:text-[#4D7C0F] transition-colors">Border Customs Clearance</Link>
+                <Link href="/services" className="hover:text-[#4D7C0F] transition-colors block py-0.5">Border Customs Clearance</Link>
               </li>
             </ul>
           </div>
 
           {/* Col 3: Company */}
-          <div className="col-span-1 md:col-span-2 space-y-4">
-            <h4 className="text-xs font-bold uppercase tracking-wider text-[#0F172A]">
+          <div className="sm:col-span-1 md:col-span-2 space-y-3">
+            <h4 className="text-xs font-bold uppercase tracking-wider text-[#0F172A] border-b border-slate-100 pb-2">
               Company
             </h4>
-            <ul className="space-y-2.5 text-xs text-slate-600 font-medium">
+            <ul className="space-y-2 text-xs text-slate-600 font-medium">
               <li>
-                <Link href="/about" className="hover:text-[#4D7C0F] transition-colors">About Us</Link>
+                <Link href="/about" className="hover:text-[#4D7C0F] transition-colors block py-0.5">About Us</Link>
               </li>
               <li>
-                <Link href="/fleet" className="hover:text-[#4D7C0F] transition-colors">Our Fleet</Link>
+                <Link href="/fleet" className="hover:text-[#4D7C0F] transition-colors block py-0.5">Our Fleet</Link>
               </li>
               <li>
-                <Link href="/network" className="hover:text-[#4D7C0F] transition-colors">GCC Coverage</Link>
+                <Link href="/network" className="hover:text-[#4D7C0F] transition-colors block py-0.5">GCC Coverage</Link>
               </li>
               <li>
-                <Link href="/gallery" className="hover:text-[#4D7C0F] transition-colors">Operations Gallery</Link>
+                <Link href="/gallery" className="hover:text-[#4D7C0F] transition-colors block py-0.5">Operations Gallery</Link>
               </li>
               <li>
-                <Link href="/faq" className="hover:text-[#4D7C0F] transition-colors">FAQ & Support</Link>
+                <Link href="/faq" className="hover:text-[#4D7C0F] transition-colors block py-0.5">FAQ & Support</Link>
               </li>
             </ul>
           </div>
 
           {/* Col 4: Quick Links */}
-          <div className="col-span-1 md:col-span-2 space-y-4">
-            <h4 className="text-xs font-bold uppercase tracking-wider text-[#0F172A]">
+          <div className="sm:col-span-1 md:col-span-2 space-y-3">
+            <h4 className="text-xs font-bold uppercase tracking-wider text-[#0F172A] border-b border-slate-100 pb-2">
               Quick Links
             </h4>
-            <ul className="space-y-2.5 text-xs text-slate-600 font-medium">
+            <ul className="space-y-2 text-xs text-slate-600 font-medium">
               <li>
-                <Link href="/tracking" className="hover:text-[#4D7C0F] transition-colors">Track Shipment</Link>
+                <Link href="/tracking" className="hover:text-[#4D7C0F] transition-colors block py-0.5">Track Shipment</Link>
               </li>
               <li>
-                <Link href="/quote" className="hover:text-[#4D7C0F] transition-colors">Online Quote</Link>
+                <Link href="/quote" className="hover:text-[#4D7C0F] transition-colors block py-0.5">Online Quote</Link>
               </li>
               <li>
-                <Link href="/network" className="hover:text-[#4D7C0F] transition-colors">Border Guide</Link>
+                <Link href="/network" className="hover:text-[#4D7C0F] transition-colors block py-0.5">Border Guide</Link>
               </li>
               <li>
-                <Link href="/network" className="hover:text-[#4D7C0F] transition-colors">Customs Docs</Link>
+                <Link href="/network" className="hover:text-[#4D7C0F] transition-colors block py-0.5">Customs Docs</Link>
               </li>
               <li>
-                <Link href="/faq" className="hover:text-[#4D7C0F] transition-colors">Help Center</Link>
+                <Link href="/faq" className="hover:text-[#4D7C0F] transition-colors block py-0.5">Help Center</Link>
               </li>
             </ul>
           </div>
 
           {/* Col 5: Help Center */}
-          <div className="col-span-1 md:col-span-2 space-y-4">
-            <h4 className="text-xs font-bold uppercase tracking-wider text-[#0F172A]">
+          <div className="sm:col-span-1 md:col-span-2 space-y-3">
+            <h4 className="text-xs font-bold uppercase tracking-wider text-[#0F172A] border-b border-slate-100 pb-2">
               Help Center
             </h4>
-            <ul className="space-y-2.5 text-xs text-slate-600 font-medium">
+            <ul className="space-y-2 text-xs text-slate-600 font-medium">
               <li>
-                <Link href="/contact" className="hover:text-[#4D7C0F] transition-colors">Contact Us</Link>
+                <Link href="/contact" className="hover:text-[#4D7C0F] transition-colors block py-0.5">Contact Us</Link>
               </li>
               <li>
-                <Link href="/faq" className="hover:text-[#4D7C0F] transition-colors">Route Guidelines</Link>
+                <Link href="/faq" className="hover:text-[#4D7C0F] transition-colors block py-0.5">Route Guidelines</Link>
               </li>
               <li>
-                <Link href="/faq" className="hover:text-[#4D7C0F] transition-colors">Terms of Transport</Link>
+                <Link href="/faq" className="hover:text-[#4D7C0F] transition-colors block py-0.5">Terms of Transport</Link>
               </li>
               <li>
-                <Link href="/contact" className="hover:text-[#4D7C0F] transition-colors">Sohar Depot Map</Link>
+                <Link href="/contact" className="hover:text-[#4D7C0F] transition-colors block py-0.5">Sohar Depot Map</Link>
               </li>
               <li>
-                <a href={`mailto:${contactInfo.email}`} className="hover:text-[#4D7C0F] transition-colors">Email Support</a>
+                <a href={`mailto:${contactInfo.email}`} className="hover:text-[#4D7C0F] transition-colors block py-0.5">Email Support</a>
               </li>
             </ul>
           </div>
 
         </div>
 
-        {/* BOTTOM COPYRIGHT & COMPLIANCE */}
-        <div className="mt-16 pt-8 border-t border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500 font-normal">
-          <div className="flex items-center gap-2">
-            <ShieldCheck className="h-4 w-4 text-[#84CC16]" />
+        {/* BOTTOM COPYRIGHT & COMPLIANCE (With extra pb on mobile for WhatsApp floating button clearance) */}
+        <div className="mt-12 sm:mt-16 pt-8 border-t border-slate-200 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-slate-500 font-normal pb-28 sm:pb-0 text-center md:text-left">
+          <div className="flex items-center justify-center md:justify-start gap-2">
+            <ShieldCheck className="h-4 w-4 text-[#84CC16] shrink-0" />
             <span>© {new Date().getFullYear()} {company.name}. All rights reserved. Commercial Registration: Oman.</span>
           </div>
-          <div className="flex gap-6">
+          <div className="flex flex-wrap items-center justify-center gap-4 sm:gap-6 text-[11px] sm:text-xs">
             <Link href="/faq" className="hover:text-slate-800 transition-colors">Privacy Policy</Link>
             <Link href="/faq" className="hover:text-slate-800 transition-colors">Terms of Carriage</Link>
             <Link href="/faq" className="hover:text-slate-800 transition-colors">Customs Compliance</Link>
