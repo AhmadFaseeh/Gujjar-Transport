@@ -17,6 +17,7 @@ const services = [
       "Dedicated high-capacity trailer transport with direct point-to-point road delivery across Oman, UAE, Saudi Arabia, Qatar, Bahrain, and Kuwait. Sealed cargo, priority border transit, and 24/7 telematics tracking.",
     benefits: ["Dedicated trailer capacity", "Direct sealed cross-border routes", "Full GPS telemetry & alerts", "Express priority transit"],
     tag: "High Capacity",
+    image: "https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?auto=format&fit=crop&w=800&q=80",
   },
   {
     icon: Layers,
@@ -25,6 +26,7 @@ const services = [
       "Cost-effective consolidated freight transport for smaller commercial shipments and palletized cargo. Regular scheduled departures from our Sohar hub with transparent per-pallet pricing.",
     benefits: ["Optimized shared cargo rates", "Regular scheduled weekly runs", "Professional pallet handling", "Complete route tracking"],
     tag: "Cost-Efficient",
+    image: "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=800&q=80",
   },
   {
     icon: Snowflake,
@@ -33,6 +35,7 @@ const services = [
       "Modern refrigerated trailers maintaining strict temperature control from -25°C to +25°C with continuous IoT temperature logging. Ideal for food, dairy, fresh produce, and pharmaceutical cargo.",
     benefits: ["Dual-sensor IoT thermal monitoring", "-25°C to +25°C precision range", "Certified food-grade interiors", "Live temperature telemetry alerts"],
     tag: "Cold Chain",
+    image: "https://images.unsplash.com/photo-1586528116493-a029325540fa?auto=format&fit=crop&w=800&q=80",
   },
   {
     icon: Shield,
@@ -41,6 +44,7 @@ const services = [
       "Specialized multi-axle low-bed and flatbed transport for heavy construction machinery, industrial equipment, excavators, and oversized project cargo with complete route clearance permits.",
     benefits: ["Up to 60-ton payload capacity", "Multi-axle hydraulic ramps", "Oversized cargo escort permits", "Professional route clearance survey"],
     tag: "Heavy Cargo",
+    image: "https://images.unsplash.com/photo-1580901368919-7738efb0f87e?auto=format&fit=crop&w=800&q=80",
   },
   {
     icon: FileText,
@@ -49,6 +53,7 @@ const services = [
       "End-to-end customs documentation, Bayan portal processing, duty clearance, and bilingual border liaison at major Oman-UAE, UAE-Saudi Arabia (Al Batha), and Qatar border checkpoints.",
     benefits: ["Oman Bayan portal clearance", "Bilingual border coordinators", "Pre-clearance documentation audit", "Minimizes border holding delays"],
     tag: "Fast Clearance",
+    image: "https://images.unsplash.com/photo-1519003722824-194d4455a60c?auto=format&fit=crop&w=800&q=80",
   },
   {
     icon: Warehouse,
@@ -57,6 +62,7 @@ const services = [
       "Secure short-term staging and cross-docking facilities at our Sohar Industrial Area hub, with inventory handling, repalletization, and cross-border dispatch coordination.",
     benefits: ["Secure bonded staging depot", "Cross-docking & repalletization", "Strategic Sohar Port location", "Short & medium-term holding"],
     tag: "Depot Staging",
+    image: "https://images.unsplash.com/photo-1587293852726-70cdb56c2866?auto=format&fit=crop&w=800&q=80",
   },
 ];
 
@@ -80,7 +86,7 @@ export default function ServicesPage() {
         </Link>
       </PageHero>
 
-      {/* SERVICES GRID */}
+      {/* SERVICES 3-COLUMN MODERN EDITORIAL GRID */}
       <section className="bg-white py-20 border-b border-slate-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-2xl mx-auto mb-14">
@@ -93,45 +99,62 @@ export default function ServicesPage() {
             </p>
           </div>
 
-          <div className="grid gap-8 lg:grid-cols-2">
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             {services.map((service) => (
               <article
                 key={service.title}
-                className="rounded-3xl border border-slate-200 bg-white overflow-hidden flex flex-col sm:flex-row shadow-sm hover:shadow-xl hover:border-[#84CC16]/60 transition-all duration-300 group"
+                className="rounded-3xl border border-slate-200 bg-white overflow-hidden flex flex-col justify-between shadow-sm hover:shadow-xl hover:border-[#84CC16]/60 transition-all duration-300 group hover:-translate-y-1"
               >
-                {/* Left: Midnight icon panel */}
-                <div className="flex flex-col items-center justify-center min-w-[140px] p-8 bg-[#0F172A] text-white relative shrink-0">
-                  <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-white/10 text-[#84CC16] mb-3 group-hover:scale-110 transition-transform">
-                    <service.icon className="h-7 w-7" strokeWidth={2} />
-                  </div>
-                  <span className="inline-block px-2.5 py-1 rounded-full bg-white/10 text-[#84CC16] text-[10px] font-bold uppercase tracking-wider border border-white/15">
-                    {service.tag}
-                  </span>
-                </div>
+                <div>
+                  {/* Top Image Banner with Floating Icon and Badge */}
+                  <div className="h-52 relative overflow-hidden bg-slate-100">
+                    <div
+                      className="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105"
+                      style={{ backgroundImage: `url('${service.image}')` }}
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-[#070D1E]/70 via-transparent to-black/20" />
+                    
+                    {/* Top Floating Badge */}
+                    <div className="absolute top-4 right-4">
+                      <span className="inline-block px-3 py-1 rounded-full bg-[#0F172A]/85 backdrop-blur-md text-[#84CC16] text-[11px] font-bold border border-white/15 shadow-md">
+                        {service.tag}
+                      </span>
+                    </div>
 
-                {/* Right: Text Content */}
-                <div className="p-7 flex flex-col flex-1 justify-between">
-                  <div>
-                    <h3 className="text-lg font-bold text-[#0F172A] mb-2 group-hover:text-[#4D7C0F] transition-colors">
+                    {/* Bottom Left Floating Icon */}
+                    <div className="absolute -bottom-0 left-6 translate-y-1/2">
+                      <div className="flex h-13 w-13 items-center justify-center rounded-2xl bg-white border border-slate-200/90 text-[#4D7C0F] shadow-lg group-hover:scale-105 group-hover:border-[#84CC16] transition-all">
+                        <service.icon className="h-6 w-6" strokeWidth={2} />
+                      </div>
+                    </div>
+                  </div>
+
+                  {/* Card Content */}
+                  <div className="p-6 pt-9">
+                    <h3 className="text-lg font-bold text-[#0F172A] mb-2 group-hover:text-[#4D7C0F] transition-colors leading-snug">
                       {service.title}
                     </h3>
-                    <p className="text-slate-600 text-xs sm:text-sm leading-relaxed mb-5 font-normal">
+                    <p className="text-slate-600 text-xs leading-relaxed mb-5 font-normal">
                       {service.description}
                     </p>
                     
-                    <ul className="space-y-2 mb-6">
+                    {/* Feature Bullets */}
+                    <div className="space-y-2 pt-2 border-t border-slate-100">
                       {service.benefits.map((b) => (
-                        <li key={b} className="flex items-center gap-2 text-xs sm:text-sm text-slate-700 font-medium">
-                          <CheckCircle2 className="h-4 w-4 text-[#65A30D] shrink-0" />
+                        <div key={b} className="flex items-center gap-2 text-xs text-slate-700 font-medium">
+                          <CheckCircle2 className="h-3.5 w-3.5 text-[#65A30D] shrink-0" />
                           <span>{b}</span>
-                        </li>
+                        </div>
                       ))}
-                    </ul>
+                    </div>
                   </div>
+                </div>
 
+                {/* Bottom Action Button */}
+                <div className="p-6 pt-0">
                   <Link
                     href="/quote"
-                    className="w-full flex items-center justify-center gap-2 py-3 rounded-2xl bg-[#F8FAFC] border border-slate-200 text-xs sm:text-sm font-bold text-[#0F172A] hover:bg-[#84CC16] hover:text-[#070D1E] hover:border-[#84CC16] transition-all shadow-sm"
+                    className="w-full flex items-center justify-center gap-2 py-3 rounded-2xl bg-[#F8FAFC] border border-slate-200 text-xs font-bold text-[#0F172A] group-hover:bg-[#84CC16] group-hover:text-[#070D1E] group-hover:border-[#84CC16] transition-all shadow-sm"
                   >
                     <span>Get Quote for this Service</span>
                     <ArrowRight className="h-3.5 w-3.5" />
